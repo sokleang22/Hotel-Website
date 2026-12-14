@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,6 +13,7 @@
     <link rel="stylesheet" href="style.css">
 
 </head>
+
 <body>
     <!-- Header section -->
     <header class="header">
@@ -35,7 +37,7 @@
 
 
     <!-- Header start -->
-     <section class="home" id="home">
+    <section class="home" id="home">
         <div class="swiper home-slider">
             <div class="swiper-wrapper">
                 <div class="swiper-slide slide" style="background: url(images/home-slide1.jpg) no-repeat;">
@@ -86,11 +88,11 @@
             </div>
         </div>
 
-     </section>
-     <!-- home secton ends -->
+    </section>
+    <!-- home secton ends -->
 
-     <!-- availability -->
-      <div class="container">
+    <!-- availability -->
+    <div class="container">
         <section class="availability">
             <form action="">
                 <div class="box">
@@ -104,18 +106,87 @@
                 <div class="box">
                     <p>adults <span></span></p>
                     <select name="adults" id="" class="input" required>
-                        <option value=""></option>
+                        <option value="0">0 Selects adults</option>
+                        <option value="1">1 adult</option>
+                        <option value="2">2 adults</option>
+                        <option value="3">3 adults</option>
+                        <option value="4">4 adults</option>
+                        <option value="5">5 adults</option>
+                        <option value="6">6 adults</option>
                     </select>
                 </div>
-                
+                <div class="box">
+                    <p>children <span></span></p>
+                    <select name="children" id="" class="input" required>
+                        <option value="0">0 Selects Children</option>
+                        <option value="1">1 child</option>
+                        <option value="2">2 children</option>
+                        <option value="3">3 children</option>
+                        <option value="4">4 children</option>
+                        <option value="5">5 children</option>
+                        <option value="6">6 children</option>
+                    </select>
+                </div>
+                <div class="box">
+                    <p>rooms <span></span></p>
+                    <select name="rooms" id="" class="input" required>
+                        <option value="0">0 Selects rooms</option>
+                        <option value="1">1 room</option>
+                        <option value="2">2 rooms</option>
+                        <option value="3">3 rooms</option>
+                        <option value="4">4 rooms</option>
+                        <option value="5">5 rooms</option>
+                        <option value="6">6 rooms</option>
+                    </select>
+                </div>
+                <div class="box">
+                    <input type="submit" value="check availability" class="btn">
+
+                </div>
             </form>
         </section>
-      </div>
-      <!-- availibity section ends  -->
+    </div>
+    <!-- availibity section ends  -->
+
+    <!-- about section starts -->
+    <section class="about" id="about">
+        <h1 class="heading">about <span>us</span></h1>
+        <div class="row">
+            <div class="image" alt="">
+                <img src="images/about.jpg" alt="">
+            </div>
+            <div class="content">
+                <h3>Welcome to our Hotel</h3>
+                <p>Discover the pinnacle of luxury and sophistication at our hotel, Where every detail is crafted
+                    to perfection. From the moment you arrive, our misson is so provide an experience that blends
+                    unparelleled elegance with personalized service.</p>
+
+                <div class="philosophy">
+                    <div class="philosophy-item">
+                        <i class="fas fa-globe"></i>
+                        <h4>Our Philosophy</h4>
+                        <p>Hotelier blends timeless design with influences to create an experience that
+                            transcends borders.</p>
+                    </div>
+                    <div class="philosophy-item">
+                        <i class="fas fa-heart"></i>
+                        <h4>Exceptional Hositality</h4>
+                        <p>Our dedicated team is committed to making every guest feel valued.</p>
+                    </div>
+                    <div class="philosophy-item">
+                        <i class="fas fa-leaf"></i>
+                        <h4>Sustainable</h4>
+                        <p>Experience indulgence with a conscience. We prioritize eco-friendly practices.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
 
     <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
     <script src="script.js"></script>
 
 </body>
+
 </html>

@@ -194,7 +194,7 @@ section{
 
 /* Active content */
 
-.home .slide .content-active{
+.home .slide .content.active{
     opacity: 1;
     transform: translateY(0);
 }
@@ -306,3 +306,68 @@ section{
 .swiper-button-prev::after{
     font-size: 2rem;
 }
+/* end */
+
+/* availability */
+.availability {
+    position:absolute;
+    z-index:10;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 92%;
+    max-width:1600px;
+    padding: 0 2rem;
+}
+
+.availability form{
+    margin-top: -100px;
+    display: flex;
+    flex-wrap:wrap;
+    gap: 1.5rem;
+    background:#eee;
+    padding: 2rem;
+    border-radius: .5rem;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    justify-content: space-between;
+}
+
+.availability form .box{
+    flex:1 1 10rem;
+    min-width: 80px;
+}
+
+.availability form .box p{
+    font-size: 2rem;
+    color: var(--black);
+}
+
+.availability form .box p span{
+    color:red;
+}
+
+.availability form .box .input,
+.availability form .box .btn{
+    width: 100%;
+    padding: 1rem;
+    font-size:1.5rem;
+    color: var(--black);
+    margin:1rem 0;
+    border-radius: .5rem;
+    border: 1px solid #ddd;
+    outline:none;
+}
+
+.availibility form .box .btn {
+    margin-top:42px;
+    color: var(--white);
+}
+
+.availability form .box .btn:hover{
+    color: var(--primary);
+}
+
+.availability form .box .input:focus{
+    border-color: var(--primary);
+}
+
+/* ends */
